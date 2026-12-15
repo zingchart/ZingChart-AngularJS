@@ -4,7 +4,10 @@
   "description": "ZingChart AngularJS Component wrapper to allow native AngularJS syntax for javascript charts, chart events, chart methods and chart styling.",
   "author": "ZingSoft Inc.",
   "license": "MIT",
-  "repository": "zingchart/zingchart-angularjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zingchart/zingchart-angularjs.git"
+  },
   "homepage": "https://www.zingchart.com/",
   "main": "index.js",
   "devDependencies": {
